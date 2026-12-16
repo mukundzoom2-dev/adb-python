@@ -1,7 +1,7 @@
 # adb-python
 
 An interactive ADB client for Android devices, designed for use from
-[a-Shell](https://apps.apple.com/app/a-shell/id1473805438). It connects to a
+[a-Shell](https://apps.apple.com/app/a-shell/id1473805438), [Termux](https://f-droid.org/packages/com.termux/), or any terminal emulator that supports python. It connects to a
 device over TCP and provides a prompt for running shell commands, transferring
 files, installing APKs, and capturing the screen.
 
