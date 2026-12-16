@@ -9,7 +9,7 @@ files, installing APKs, and capturing the screen.
 
 - Python 3
 - A device with ADB over TCP enabled and reachable on the same network
-- `adb-shell`, installed automatically the first time the script runs
+- `adb-shell` module, installed automatically the first time the script runs
 
 The script uses the pure-Python `adb-shell` library; the `adb` command-line
 program is not needed to use it. It does use `adb` during initial setup if
@@ -48,24 +48,24 @@ binary directories to `PATH`.
 
 | Input | Action |
 | --- | --- |
-| `command` | Run a command on the device |
-| `shell command` | Run a device command with an explicit `shell` prefix |
-| `!command` | Run a command in the local environment, such as `!ls` |
-| `cd <dir>` | Change the device working directory |
-| `!cd <dir>` or `lcd <dir>` | Change the local working directory |
-| `command > file` | Save device command output to a local file |
-| `command >> file` | Append device command output to a local file |
-| `device-command \| local-command` | Pipe device output to a local command |
-| `write <file>` | Write local text to a file; finish with a line containing `.` |
-| `write -a <file>` | Append local text to a file |
-| `push <local> <remote>` | Copy a local file to the device |
-| `pull <remote> <local>` | Copy a device file to the local environment |
-| `install <file.apk>` | Push an APK to the device and run `pm install -r` |
-| `screenshot [name.png]` | Capture the device screen |
-| `record [seconds] [name.mp4]` | Record the screen (10 seconds by default; 1–180 seconds) |
-| `reconnect` | Reconnect to the device |
-| `help` | Show the built-in command summary |
-| `exit` or `quit` | Leave the client |
+| `command` | Runs a command on the device |
+| `shell command` | Runs a device command with an explicit `shell` prefix |
+| `!command` | Runs a command in the local environment, such as `!ls` |
+| `cd <dir>` | Changes the device working directory |
+| `!cd <dir>` or `lcd <dir>` | Changes the local working directory |
+| `command > file` | Saves device command output to a local file |
+| `command >> file` | Appends device command output to a local file |
+| `device-command \| local-command` | Pipes device output to a local command |
+| `write <file>` | Writes local text to a file; finish with a line containing `.` |
+| `write -a <file>` | Appends local text to a file |
+| `push <local> <remote>` | Copies a local file to the device |
+| `pull <remote> <local>` | Copies a device file to the local environment |
+| `install <file.apk>` | Pushes an APK to the device and runs `pm install -r` |
+| `screenshot [name.png]` | Captures the device screen |
+| `record [seconds] [name.mp4]` | Records the screen (10 seconds by default; 1–180 seconds) |
+| `reconnect` | Reconnects to the device |
+| `help` | Shows the built-in command summary |
+| `exit` or `quit` | Leaves the client |
 
 Quote file paths that contain spaces, for example:
 
