@@ -66,7 +66,7 @@ def ensure_deps():
         import adb_shell.adb_device  # noqa: F401,F811
     except ImportError:
         print('Install did not finish. Run "pip install adb-shell" yourself,')
-        print('then restart a-Shell and run this again.')
+        print('then restart your terminal and run this again.')
         sys.exit(1)
 
 
@@ -97,7 +97,7 @@ def get_target():
         except ValueError:
             pass  # old or damaged file: ask again
     if not ip:
-        ip = input('Device IP: ').strip()
+        ip = input('Enter your device IP: ').strip()
     with open(CONF, 'w') as f:
         f.write(f'{ip}|{today}')
     return ip, port
@@ -150,7 +150,7 @@ def run_local(cmd):
     first = cmd.split()[0]
     if first in INTERACTIVE:
         print(f"'{first}' needs the full terminal and freezes inside this tool.")
-        print('Type exit, run it at the normal a-Shell prompt, then start this tool again.')
+        print('Type exit, run it at the local prompt, then start this tool again.')
         return
     if cmd == 'cd' or cmd.startswith('cd '):
         target = cmd[2:].strip() or os.path.expanduser('~')
