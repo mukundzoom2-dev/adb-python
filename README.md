@@ -42,13 +42,6 @@ as connecting to port `5555`.
 
 ## Using the prompt
 
-After connecting, enter device shell commands at the prompt:
-
-```text
-device-name:/sdcard> getprop ro.build.version.release
-device-name:/sdcard> pm list packages
-```
-
 Commands run from `/sdcard` by default. `cd` changes the device working
 directory, which is remembered between commands. The client adds common system
 binary directories to `PATH`.
@@ -78,6 +71,7 @@ Quote file paths that contain spaces, for example:
 
 ```text
 push "My Files/app.apk" /sdcard/Download/
+               or
 install "My Files/app.apk"
 ```
 
