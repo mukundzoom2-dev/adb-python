@@ -85,23 +85,6 @@ File transfers are sent in chunks through the device shell and checked by
 size, and by MD5 when `md5sum` is available on the device. Screenshots and
 recordings are saved in the local working directory.
 
-## Android settings
-
-Commands such as `settings put secure ...` are sent to the device shell as
-ordinary commands; the client does not grant Android permissions or bypass
-device policies. For example, enabling an accessibility service generally
-involves both its component name and the master accessibility switch:
-
-```sh
-settings put secure enabled_accessibility_services package.name/.ServiceName
-settings put secure accessibility_enabled 1
-```
-
-The service must be declared by the installed app as an accessibility
-service. Android or the device manufacturer may also restrict activation;
-check the values with `settings get secure` and consult the device's Android
-version and policy when a setting does not persist.
-
 ## License
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
