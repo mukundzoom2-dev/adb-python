@@ -5,6 +5,11 @@ An interactive ADB client for Android devices, designed for use from
 device over TCP and provides a prompt for running shell commands, transferring
 files, installing APKs, and capturing the screen.
 
+
+## 🚨WARNING🚨
+
+DO NOT NAME THIS FILE `adb_shell.py` AS IT WILL SHADOW THE `adb-shell` LIBRARY AND WILL NOT WORK.
+
 ## Requirements
 
 - Python 3
